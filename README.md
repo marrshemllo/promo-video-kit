@@ -24,8 +24,10 @@ SRT subtitles and mix in a narration track.
 
 ## Install
 
+Install directly from GitHub:
+
 ```bash
-pip install promo-video-kit
+pip install git+https://github.com/marrshemllo/promo-video-kit
 ```
 
 You also need [ffmpeg](https://ffmpeg.org/download.html):
