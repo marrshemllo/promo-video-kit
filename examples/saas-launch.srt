@@ -1,0 +1,15 @@
+1
+00:00:00,500 --> 00:00:03,500
+Still juggling tasks in spreadsheets?
+
+2
+00:00:04,500 --> 00:00:07,500
+Meet TaskFlow, plan and track work in one board.
+
+3
+00:00:08,500 --> 00:00:12,500
+Automations handle reminders and handoffs for you.
+
+4
+00:00:13,500 --> 00:00:16,500
+Start free today, no credit card required.

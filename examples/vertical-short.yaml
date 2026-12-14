@@ -1,0 +1,19 @@
+title: Vertical short for Shorts/Reels/TikTok
+format: portrait
+fps: 30
+scenes:
+  - title: "Your notes, everywhere"
+    subtitle: "Syncs in under a second"
+    duration: 3
+    background: "#111827"
+    foreground: "#f9fafb"
+  - title: "Write once"
+    subtitle: "Read on phone, tablet and desktop"
+    duration: 3
+    background: "#4c1d95"
+    foreground: "#f5f3ff"
+  - title: "Try it free"
+    subtitle: "Link in bio"
+    duration: 3
+    background: "#831843"
+    foreground: "#fdf2f8"
